@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Mevsimsel dalgalanmalara ve düzensiz talep yapısına sahip denizcilik yedek parça verileri üzerinde ABC-XYZ sınıflandırması, emniyet stoğu, ROP, EOQ ve 12 aylık geriye dönük politika simülasyonu gibi karar destek algoritmalarını arayüzden bağımsız, okunaklı ve birim testleriyle doğrulanabilir bir servis katmanında kurgulamak; yüksek hacimli stok hareketleri ve CSV veri işlemlerini esnek biçimde yönetmek ve harici bir sunucu kurulumuna ihtiyaç duymadan verileri tek bir taşınabilir dosyada kalıcı olarak saklamak amacıyla Python ve SQLite teknolojileri tercih ettim.
-=======
 # MarinaStok — Yat Yedek Parça Mağazası için Stok Yenileme Karar Destek Sistemi
 
 **Ders:** BSM2501 Tedarik Zinciri ve Lojistik (2026-2027 Güz Yarıyılı)  
@@ -72,4 +69,3 @@ Göcek'te yat ve teknelere yedek parça satan **Mavi Pruva Denizcilik** mağazas
 
 ## 7. Yapay Zekâ Kullanım Beyanı
 Bu projenin 1. hafta analiz ve tasarım aşamasında proje yönergesinin yapılandırılması, depo klasör iskeletinin oluşturulması, ER veri modeli varlıklarının netleştirilmesi ve dokümantasyon taslaklarının düzenlenmesi amacıyla üretken yapay zekâ (Gemini) aracından yararlanılmıştır. Tüm lojistik kavram seçimleri, sistem kuralları ve tasarım kararları ders notları doğrultusunda kontrol edilerek doğrulanmıştır.
->>>>>>> d427c8d (MarinaStok proje dosyaları eklendi)
